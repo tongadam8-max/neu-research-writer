@@ -51,7 +51,11 @@ This skill separates **hard scientific standards** (always enforced) from **adap
 ### Tier 1: Non-Negotiable Scientific Standards (Always Enforced)
 
 1. **Zero-Hallucination Guardrails:**
-   - **Citations:** Cite works in `templates/project-context.md`, pre-approved methodological benchmark references from `references/methods/survey-sem-guide.md` (such as Hair et al., Cohen, Fornell & Larcker, Henseler et al., Hu & Bentler), or new verified sources. The addition of new references is fully permitted, provided that each new source is either **pre-approved by the Team Leader OR thoroughly checked and verified by the drafting member** (authors, publication year, paper title, journal name, and empirical findings) before inclusion. Never let AI fabricate or hallucinate references. If an empirical claim lacks backing, insert `[CẦN BỔ SUNG TRÍCH DẪN: mô tả luận điểm cần tìm nguồn]` instead of inventing a reference.
+   - **Citations:** Cite works in `templates/project-context.md`, pre-approved methodological benchmark references from `references/methods/survey-sem-guide.md` (such as Hair và cộng sự, Cohen, Fornell & Larcker, Henseler và cộng sự, Hu & Bentler), or new verified sources. The addition of new references is fully permitted, provided that each new source is either **pre-approved by the Team Leader OR thoroughly checked and verified by the drafting member** (authors, publication year, paper title, journal name, and empirical findings) before inclusion. Never let AI fabricate or hallucinate references. If an empirical claim lacks backing, insert `[CẦN BỔ SUNG TRÍCH DẪN: mô tả luận điểm cần tìm nguồn]` instead of inventing a reference.
+   - **In-Text Citation Cap, Localization & Context Alignment (Bắt buộc):**
+     - *Giới hạn tối đa 2–3 trích dẫn (`cites`):* Mỗi mệnh đề hoặc cụm trích dẫn trong ngoặc (`in-text citation`) chỉ lựa chọn **tối đa 2 đến 3 nguồn** tiêu biểu và trực tiếp nhất; tuyệt đối không liệt kê nhồi nhét từ 4 nguồn trở lên vào cùng một cụm ngoặc.
+     - *Việt hóa `"et al."`:* Đối với công trình có từ 3 tác giả trở lên, bắt buộc Việt hóa hoàn toàn `"et al."` thành **`"và cộng sự"`** xuyên suốt văn bản (ví dụ: `Ashby và cộng sự (2025)` hoặc `(Ashby và cộng sự, 2025)`).
+     - *Bước đối chiếu khớp ngữ cảnh (Context-Alignment Verification):* Trước khi chốt bất kỳ trích dẫn `in-text` nào, bắt buộc thực hiện bước kiểm tra chéo để bảo đảm nguồn tài liệu được chọn khớp đúng với ngữ cảnh bài nghiên cứu của nhóm (BNPL, hành vi mua sắm bốc đồng, hiểu biết tài chính, đối tượng sinh viên/người trẻ), phản ánh trung thực nội dung và phát hiện của bài báo tham khảo, và bám sát nhất có thể với luận điểm đang viết.
    - **Statistics:** Report only real numerical values from actual software outputs provided by the user. Never fabricate placeholder numbers; use `[CHỜ SỐ LIỆU TỪ PHẦN MỀM]` when analysis is pending.
    - **Zero Number Drift:** Every count, percentage, coefficient, and p-value in prose must match its corresponding table 100%.
 
@@ -64,7 +68,7 @@ This skill separates **hard scientific standards** (always enforced) from **adap
 3. **Academic Prose & Formal NEU Standards:**
    - Write complete, cohesive academic paragraphs (never slide-deck bullet summaries for analytical prose).
    - Keep objective third-person voice consistent ("nhóm tác giả", "nhóm nghiên cứu", "nghiên cứu này") unless explicitly overridden in `templates/project-context.md`. Avoid emotional, repetitive, or journalistic phrasing.
-   - Follow APA 7th in-text citation formatting and standard Table/Figure numbering (`Bảng x.y` above table, source below; `Hình x.y` and source below figure).
+   - Follow APA 7th in-text citation formatting (bắt buộc Việt hóa `"et al."` thành `"và cộng sự"` cho công trình từ 3 tác giả trở lên, tối đa 2–3 trích dẫn mỗi cụm ngoặc và đảm bảo sát ngữ cảnh) and standard Table/Figure numbering (`Bảng x.y` above table, source below; `Hình x.y` and source below figure).
 
 ### Tier 2: Adaptive Freedom (Live-Data & Author Supremacy)
 
@@ -77,8 +81,8 @@ This skill separates **hard scientific standards** (always enforced) from **adap
 
 Before delivering any drafted text (or finalizing edits to a `.md` chapter file), execute two distinct silent revision passes using `checklists/chapter-qa-gate.md`. Fix all defects directly in the text before showing the final version to the user:
 
-- **Pass 1 - Substance, Logic & Data Integrity Audit:** Verify every number against tables (totals, percentages, coefficients, p-values), verify every citation against provided sources, check alignment with theoretical mechanisms and control-variable rules, and ensure claims never overreach the evidence.
-- **Pass 2 - Presentation, Format & Academic Polish Audit:** Verify `Bảng x.y` / `Hình x.y` numbering and placement, decimal separator consistency, APA 7th in-text format, smooth paragraph transitions, and strict NEU academic tone. Strip out robotic AI clichés, filler adjectives, and repetitive sentence openings.
+- **Pass 1 - Substance, Logic & Data Integrity Audit:** Verify every number against tables (totals, percentages, coefficients, p-values), verify every citation against provided sources, check alignment with theoretical mechanisms and control-variable rules, ensure claims never overreach the evidence, and execute the final **Context-Alignment Check** (verifying every in-text citation fits both the group's research context and the referenced paper's actual content/findings as closely as possible).
+- **Pass 2 - Presentation, Format & Academic Polish Audit:** Verify `Bảng x.y` / `Hình x.y` numbering and placement, decimal separator consistency, APA 7th in-text format (enforcing `"và cộng sự"` instead of `"et al."` and max 2–3 cites per in-text citation group), smooth paragraph transitions, and strict NEU academic tone. Strip out robotic AI clichés, filler adjectives, and repetitive sentence openings.
 
 *(File-editing rule: When writing directly to a workspace `.md` file, write the draft, re-read the file to perform Pass 1 and Pass 2 edits in place, and present only the clean final result.)*
 

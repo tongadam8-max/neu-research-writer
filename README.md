@@ -12,7 +12,7 @@
 1. **Khóa trí nhớ hệ thống (`templates/project-context.md`):** Đã khóa cứng 100% bối cảnh đề tài, Outline 5 chương, 15 biến quan sát (`BNPL1`–`BNPL4`, `FL1`–`FL6`, `IB1`–`IB5`), 03 biến kiểm soát (`CONTROL1`–`CONTROL3`) và **27 tài liệu tham khảo đã xác thực chuẩn APA 7th**.
 2. **Quy chuẩn khoa học tiệm cận Q1:** Áp dụng tư duy lập luận "Vòng lặp học thuật khép kín" kết hợp cơ chế kiểm định chất lượng 2 vòng (Pass 1 - Cốt lõi & Pass 2 - Định dạng) trong `checklists/chapter-qa-gate.md`.
 3. **Phân nhánh độc lập cho 5 thành viên:** Mỗi thành viên sở hữu 01 branch riêng biệt để viết các phần được phân công, tránh xung đột mã nguồn (merge conflict) và dễ dàng quản lý tiến độ.
-4. **Tự động hóa xuất bản Word chuẩn NEU:** Tự động hợp nhất 39 file bản thảo Markdown trong thư mục `drafts/` thành file báo cáo nghiệm thu hoàn chỉnh [BaoCaoTongKet.docx](file:///d:/neu-research-writer/BaoCaoTongKet.docx) chuẩn lề, font Times New Roman 13pt, bảng viền Table Grid và phân trang tự động.
+4. **Tự động hóa xuất bản Word chuẩn NEU:** Tự động hợp nhất 36 file bản thảo Markdown trong thư mục `drafts/` thành file báo cáo nghiệm thu hoàn chỉnh [BaoCaoTongKet.docx](file:///d:/neu-research-writer/BaoCaoTongKet.docx) chuẩn lề, font Times New Roman 13pt, bảng viền Table Grid và phân trang tự động.
 
 ---
 
@@ -24,7 +24,7 @@ neu-research-writer/
 ├── SKILL.md                               # Bộ quy tắc điều phối AI lõi (luật khoa học, trích dẫn, định tuyến)
 ├── BaoCaoTongKet.docx                     # File báo cáo toàn văn tổng hợp xuất ra chuẩn mẫu NEU
 ├── requirements.txt                       # Danh mục thư viện Python cần thiết
-├── drafts/                                # HỆ THỐNG 39 FILE BẢN THẢO OUTLINE 5 CHƯƠNG ĐÃ KHÓA
+├── drafts/                                # HỆ THỐNG 36 FILE BẢN THẢO OUTLINE 5 CHƯƠNG ĐÃ KHÓA
 │   ├── 00-01-Loi-cam-doan.md
 │   ├── 00-02-Danh-muc-Bang-bieu.md        # Trình bày dạng Bảng Markdown
 │   ├── 00-03-Danh-muc-Hinh.md             # Trình bày dạng Bảng Markdown
@@ -143,8 +143,8 @@ Sau khi các file trong `drafts/` được cập nhật, bất kỳ thành viên
    .venv\Scripts\python.exe scripts\export_to_docx.py
    ```
 3. File kết quả sẽ được tạo tại [BaoCaoTongKet.docx](file:///d:/neu-research-writer/BaoCaoTongKet.docx) với đầy đủ định dạng chuẩn:
-   - Lề chuẩn: Trái 3,5 cm; Phải 2,0 cm; Trên 2,5 cm; Dưới 2,5 cm.
-   - Giãn dòng 1.5 lines, thụt đầu dòng 1,27 cm, căn đều 2 bên (Justify).
+   - Khổ A4, lề chuẩn: Trái 3,0 cm; Phải 2,0 cm; Trên 2,0 cm; Dưới 2,0 cm.
+   - Giãn dòng Multiple 1.3, thụt đầu dòng 1,27 cm, căn đều 2 bên (Justify).
    - Tự động ngắt trang hợp lý giữa các chương, tài liệu tham khảo và từng phụ lục.
 
 ---
